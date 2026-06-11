@@ -1,0 +1,14 @@
+.DS_Store
+.ipynb_checkpoints/
+.venv/
+
+# Local training data and archives
+data/raw/CUB_200_2011/
+data/raw/CUB_200_2011.tgz
+
+# Generated artifacts
+outputs/
+logs/
+*.log
+*.pth
+
